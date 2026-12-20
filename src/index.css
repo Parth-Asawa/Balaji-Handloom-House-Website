@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-serif-royal {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Subtle royal woven linen background grain */
+.linen-pattern {
+  background-color: #FAF7F2;
+  background-image:
+    radial-gradient(rgba(153, 27, 27, 0.04) 1px, transparent 0),
+    radial-gradient(rgba(180, 130, 50, 0.05) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.gold-shimmer {
+  background: linear-gradient(120deg, #B8860B, #E5C158, #B8860B);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
