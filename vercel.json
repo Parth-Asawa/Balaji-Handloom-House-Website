@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "/community",
+      "destination": "https://chat.whatsapp.com/C7SBQkQTN342DzkWGWNNV2",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",

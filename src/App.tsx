@@ -19,6 +19,23 @@ function ScrollToTop() {
   return null;
 }
 
+function CommunityRedirect() {
+  useEffect(() => {
+    window.location.replace('https://chat.whatsapp.com/C7SBQkQTN342DzkWGWNNV2');
+  }, []);
+  return (
+    <div className="min-h-[60vh] flex flex-col items-center justify-center text-center px-4">
+      <p className="text-lg font-semibold text-[#2B1B17]">Opening Balaji Handloom House WhatsApp Community...</p>
+      <a
+        href="https://chat.whatsapp.com/C7SBQkQTN342DzkWGWNNV2"
+        className="mt-4 px-5 py-2.5 rounded-full bg-[#25D366] text-white font-semibold text-sm"
+      >
+        Tap here if not redirected
+      </a>
+    </div>
+  );
+}
+
 function App() {
   return (
     <EnquiryProvider>
@@ -35,6 +52,7 @@ function App() {
               <Route path="/lookbook" element={<Lookbook />} />
               <Route path="/about" element={<About />} />
               <Route path="/privacy" element={<Privacy />} />
+              <Route path="/community" element={<CommunityRedirect />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </main>

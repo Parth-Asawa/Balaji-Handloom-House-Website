@@ -40,6 +40,7 @@
 | `/lookbook` | `src/pages/Lookbook.tsx` | 4 interactive magazine spreads with clickable room hotspots, fabric specs, and 1-tap full-look WhatsApp enquiry. |
 | `/about` | `src/pages/About.tsx` | Store heritage, live Open Now (`11 AM – 9 PM`) indicator, Wedding Trousseau & Wholesale/Bulk info, and embedded Google Map. |
 | `/privacy` | `src/pages/Privacy.tsx` | Meta / WhatsApp Business compliance Privacy Policy page (`https://balajihandloomhouse.in/privacy`). |
+| `/community` | `vercel.json` + `src/App.tsx` | Redirects to the WhatsApp Community (`https://chat.whatsapp.com/C7SBQkQTN342DzkWGWNNV2`) so Meta WhatsApp template buttons can use `https://balajihandloomhouse.in/community`. |
 
 ### Shared Components & State
 - `src/context/EnquiryContext.tsx` — `localStorage`-backed Enquiry Bag (`balaji_website_shortlist`) across all pages.
