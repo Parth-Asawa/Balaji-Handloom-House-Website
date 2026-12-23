@@ -16,8 +16,10 @@ import {
 import { STORE_INFO, buildWhatsAppUrl } from '../data/catalog';
 
 export default function About() {
-  const currentHour = new Date().getHours();
-  const isOpenNow = currentHour >= STORE_INFO.openHour && currentHour < STORE_INFO.closeHour;
+  const now = new Date();
+  const currentHour = now.getHours();
+  const closeHour = now.getDay() === 0 ? STORE_INFO.sundayCloseHour : STORE_INFO.closeHour;
+  const isOpenNow = currentHour >= STORE_INFO.openHour && currentHour < closeHour;
 
   return (
     <div className="min-h-screen bg-[#FAF6F0] text-[#2B1B17]">

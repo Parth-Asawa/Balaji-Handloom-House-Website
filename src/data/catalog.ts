@@ -7,9 +7,10 @@ export const STORE_INFO = {
   whatsappDisplay: '+91 76749 39354',
   instagram: 'https://www.instagram.com/balajihandloomhouse123/',
   instagramHandle: '@balajihandloomhouse123',
-  timings: '11:00 AM – 9:00 PM (Open All Days)',
+  timings: 'Mon–Sat: 11:00 AM – 9:00 PM | Sun: 11:00 AM – 3:00 PM',
   openHour: 11,
   closeHour: 21,
+  sundayCloseHour: 15,
   mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Balaji+Handloom+House+Ramkote+Sultan+Bazar+Hyderabad+500095',
   mapsEmbedUrl: 'https://maps.google.com/maps?q=Balaji+Handloom+House+Ramkote+Sultan+Bazar+Hyderabad+500095&t=&z=16&ie=UTF8&iwloc=&output=embed',
 };

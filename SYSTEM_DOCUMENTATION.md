@@ -16,7 +16,7 @@
 ### Business Details (`src/data/catalog.ts`)
 - **Name:** Balaji Handloom House — Home Furnishings & Heritage Handlooms
 - **Address:** `# 4-2-453/2, Beside Badi Chawdi Police Station Lane, Ramkote, Sultan Bazar, Hyderabad, Telangana 500095`
-- **Timings:** `11:00 AM – 9:00 PM (Open All Days)`
+- **Timings:** `Mon–Sat: 11:00 AM – 9:00 PM | Sun: 11:00 AM – 3:00 PM`
 - **Phone:** `9989189290`
 - **WhatsApp Enquiries:** `+91 76749 39354` (`917674939354`)
 - **Instagram:** `@balajihandloomhouse123`
